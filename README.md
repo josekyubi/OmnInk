@@ -40,7 +40,7 @@ OmnInk lets you draw, write and highlight on top of anything on your screen: pre
    (Windows blocks files downloaded from the Internet and the program can't start otherwise. If you forgot, run in PowerShell: `Get-ChildItem -Path 'C:\path\to\OmnInk' -Recurse | Unblock-File`.)
 3. Extract it anywhere (for example `D:\OmnInk`) and run `OmnInk.exe`.
 
-**Requirements**: Windows 10 (version 2004 / build 19041 or newer recommended) and .NET Framework 4.8, which already ships with Windows 10 and 11.
+**Requirements**: Windows 10 (version 2004 / build 19041 or newer recommended) and .NET Framework 4.8 (already ships with Windows 10 and 11).
 
 ## Quick start
 
@@ -89,7 +89,7 @@ Anotaciones en pantalla para Windows, simples y portátiles: sin instalador y si
    (Windows bloquea los archivos descargados de Internet y el programa no arranca. Si lo olvidaste, en PowerShell: `Get-ChildItem -Path 'C:\ruta\OmnInk' -Recurse | Unblock-File`.)
 3. Descomprime en cualquier carpeta (por ejemplo `D:\OmnInk`) y ejecuta `OmnInk.exe`.
 
-**Requisitos**: Windows 10 (se recomienda la versión 2004, compilación 19041, o superior) y .NET Framework 4.8, que ya viene con Windows 10 y 11.
+**Requisitos**: Windows 10 (se recomienda la versión 2004, compilación 19041, o superior) y .NET Framework 4.8 (ya viene con Windows 10 y 11).
 
 ## Uso rápido
 
