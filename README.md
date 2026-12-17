@@ -8,10 +8,10 @@ Simple on-screen annotation for Windows. Portable, no installer, no extra depend
 </p>
 
 <p align="center">
-<a href="../../releases/latest"><b>⬇ Download the latest version (Releases)</b></a>
+<a href="../../releases/latest"><b> Download the latest version (Releases)</b></a>
 </p>
 
-> **Just want to use it?** Do **not** use the green *Code → Download ZIP* button: that only gives you the source code.
+> **Just want to use it?...** 
 > Go to **[Releases](../../releases/latest)** and download `OmnInk-x.y.z-portable.zip`.
 
 ![OmnInk](docs/screenshot.png)
@@ -79,7 +79,7 @@ The portable layout (exe + `config`) is assembled by hand: copy the contents of 
 
 Anotaciones en pantalla para Windows, simples y portátiles: sin instalador y sin dependencias extra.
 
-> **¿Solo quieres usarlo?** No uses el botón verde *Code → Download ZIP*: solo descarga el código fuente.
+> **¿Solo quieres usarlo?..**
 > Entra a **[Releases](../../releases/latest)** y descarga `OmnInk-x.y.z-portable.zip`.
 
 ## Instalación (portátil)
