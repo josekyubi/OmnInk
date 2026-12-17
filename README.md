@@ -14,7 +14,7 @@ Simple on-screen annotation for Windows. Portable, no installer, no extra depend
 > **Just want to use it?** Do **not** use the green *Code → Download ZIP* button: that only gives you the source code.
 > Go to **[Releases](../../releases/latest)** and download `OmnInk-x.y.z-portable.zip`.
 
-<!-- Add a screenshot of the toolbar in action:  ![OmnInk](docs/screenshot.png) -->
+![OmnInk](docs/screenshot.png)
 
 ## What is OmnInk?
 
